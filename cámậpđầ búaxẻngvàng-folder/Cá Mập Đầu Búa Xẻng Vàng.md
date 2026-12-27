@@ -1,0 +1,15 @@
+#### 5. `05_Ca_Map_Dau_Bua_Xeng_Vang` (X = +12)
+- **Tạo hình & cấu trúc khối:**
+  - **Thân chính:** Cá mập chibi thân thuôn dài mập mạp, phần lưng vồng cao mượt, bụng dưới cong mềm. Hai bên hông sau đầu tạo 3–4 đường rãnh khe mang ngắn hơi lõm nhẹ vào thân. Phía trên lưng có 1 vây lưng hình lưỡi liềm lớn vươn cao, gần cuống đuôi có 1 vây lưng phụ nhỏ và 2 vây hậu môn nhỏ phía dưới. Vây đuôi bản lớn xẻ chữ V, thùy trên dài và vểnh cao hơn thùy dưới.
+  - **Đầu búa xẻng vàng:** Toàn bộ phần đầu phía trước biến tấu thành chiếc **lưỡi xẻng vàng** bản rộng, dẹt ngang, mũi xẻng bo tròn đều mềm mại. Mặt trên đầu xẻng hơi võng lòng chảo nhẹ ở giữa giống xẻng xúc thật, ranh giới nối giữa đầu xẻng vàng và thân tím tạo đường lượn sóng/răng cưa mềm. Hai mắt cầu tròn to nằm ngay hai bên mép sau của đầu xẻng.
+  - **Miệng & răng:** Ngay dưới gầm đầu xẻng là khuôn miệng rộng cười nhẹ màu trắng kem, lộ rõ 2 chiếc răng nanh tam giác nhỏ màu trắng nhô xuống hai bên khóe miệng.
+  - **Vây ngực & viền vàng:** Hai vây ngực bản rộng vươn chéo xuống dưới (chạm sát Z = 0 cùng đầu bụng để giữ dáng). Dọc mép sau của vây lưng, hai vây ngực và toàn bộ mép ngoài vây đuôi đều chạy dải viền vàng nổi bật.
+- **Bảng màu & vật liệu (Matte toy, Roughness 0.35–0.42):**
+  - Thân chính, vây lưng, vây ngực & đuôi: Tím đậm (`#7B2582`)
+  - Vùng bóng chuyển khối (gầm vây, khe mang, dưới đuôi): Tím thẫm (`#521458`)
+  - Điểm sáng phản chiếu trên sống lưng: Tím sáng (`#9C41A3`)
+  - Đầu búa xẻng & dải viền mép các vây: Vàng nắng (`#F4B625`)
+  - Điểm sáng ở viền đầu xẻng & chóp vây: Vàng tươi (`#FFD452`)
+  - Bụng & cằm dưới: Trắng kem (`#F9F5EC`)
+  - Chuyển sắc tối vùng bụng dưới: Kem xám nhạt (`#E5DEC9`)
+  - Mắt: Đồng tử đen tối (`#1A1A1A`), điểm sáng tròn nhỏ (`#FFFFFF`)
