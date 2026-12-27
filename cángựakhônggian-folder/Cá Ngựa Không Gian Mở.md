@@ -1,0 +1,15 @@
+#### 1. `01_Ca_Ngua_Khong_Gian_Mo` (X = -12)
+- **Tạo hình & cấu trúc khối:**
+  - **Thân chính & thế đứng:** Dáng cá ngựa đứng thẳng theo đường cong chữ S mềm mại (tổng chiều cao khoảng 3.5–4m, hướng mặt về phía -Y hoặc +X thống nhất). Phần đầu gập nhẹ về phía trước, vùng cổ thắt gọn, phần bụng dưới phình tròn đầy đặn. Phần đuôi thuôn nhỏ dần xuống dưới và cuộn thành 1.5–2 vòng xoắn ốc tròn trịa hướng vào trong phía trước để tạo dáng chắc chắn, điểm thấp nhất của vòng đuôi chạm sát mặt phẳng Z = 0.
+  - **Đầu, mõm & mắt:** Đầu hình giọt nước bo tròn, kéo dài phía trước thành chiếc mõm ống trụ nhỏ hơi loe nhẹ ở đầu miệng (mặt trong miệng lõm nhẹ). Hai hốc mắt đặt hai bên đầu, mắt gồm khối cầu đen bóng/nhám vừa lồng trong vòng tròng trắng nổi gờ nhẹ và một chấm sáng tròn trắng nhỏ.
+  - **Bụng & ức phân đốt:** Dọc toàn bộ mặt trước từ cổ, ức, bụng đến mặt trong đuôi là mảng kem ấm chia làm 7–9 đốt ngang ôm cong theo thân bằng các đường rãnh chìm (groove) rõ nét.
+  - **Mào, vây & viền trang trí:** Dọc từ đỉnh trán chạy xuống hết sống lưng là dải mào dựng đứng cách điệu theo kiểu vương miện mềm: phần mào trước đỉnh đầu phồng dày màu vàng, dải phía sau kéo dài xuống lưng màu đỏ sẫm có gờ bo tròn. Hai bên đầu (sau mắt) gắn 2 vây tai nhỏ hình quạt có khía gân nhẹ; phía sau lưng gắn 1 vây lưng hình quạt tròn bo mềm (phần gốc đỏ sẫm, viền ngoài vàng nắng). Chạy dọc rìa cổ, sống lưng và hai bên hông đuôi có các dải viền/hoa văn đỏ sẫm ôm sát thân.
+- **Bảng màu & vật liệu (Matte toy, Roughness 0.36–0.42):**
+  - Thân chính & vùng đầu trên: Tím đậm (`#3F2144`)
+  - Vùng bóng chuyển khối (gầm cổ, kẽ đuôi, vùng khuất): Tím thẫm (`#28142C`)
+  - Bụng & ức phân đốt: Kem ấm (`#FFF2D2`)
+  - Mào trước đỉnh đầu, cặp vây tai & mép ngoài vây lưng: Vàng nắng (`#F4B634`)
+  - Điểm nhấn sáng ở đỉnh mào & rìa vây: Vàng nhạt (`#FFE585`)
+  - Viền cổ, dải lưng, gốc vây lưng & hoa văn đuôi: Đỏ sẫm (`#B8283D`)
+  - Nếp gấp tối ở rãnh viền & vòng cuộn đuôi: Đỏ thẫm (`#841525`)
+  - Mắt: Đồng tử đen tối (`#1A1A1A`), tròng trắng & điểm sáng tròn nhỏ (`#FFFFFF`)
